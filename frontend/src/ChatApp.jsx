@@ -82,7 +82,7 @@ export default function ChatApp() {
 
   return (
     <div>
-     <h2 className='name'>manguniManoGPT</h2>
+     <h2 className='name'>GPT</h2>
       
       
       <div className='content' style={{ height: '100%', overflowY: 'auto', padding: '10px 100px 100px 100px', marginBottom: '10px' }}>
@@ -131,4 +131,5 @@ export default function ChatApp() {
       </div>
     </div>
   );
+
 }
