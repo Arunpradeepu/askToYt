@@ -1,0 +1,148 @@
+body{
+  background-color: rgb(34, 34, 34);
+}
+
+.content {
+
+  margin: 0% 10% 0% 10%;
+  border-radius: 20px;
+  
+}
+
+.msg {
+  
+  padding: 0px 10px 0px 10px;
+  width: fit-content;
+  color: rgb(255, 255, 255);
+  border-radius: 10px;
+}
+
+
+
+.role{
+  margin-bottom: 110px;
+}
+
+.msg-wrap{
+  display: flex;
+  width: 100%;
+}
+
+.msg-wrap.user{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  border-radius: 18px;
+  font-size: 15px;
+  background-color: rgb(70, 70, 70);
+  width: fit-content;
+}
+
+.msg-wrap.user p{
+  margin: 8px 13px 8px 13px;
+
+}
+
+
+.inputBox{
+  position: fixed;
+ background-color: rgb(215, 215, 215);
+  padding: 10px 10px 10px 40px;
+  border:0.5px solid rgb(122, 122, 122);
+  border-radius: 30px;
+
+  bottom: 25px;   
+  right: 16%;    
+  z-index: 1000;
+  width: 66%;
+ display: flex;
+}
+
+.inputBox input{
+  width: 100%;
+  
+  border: none;
+  font-size: 16px;
+  background-color: transparent;
+}
+
+.inputBox button{
+  width: 10%;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+
+.copy {
+  color: rgb(255, 255, 255);
+  align-items: center;
+
+  
+  gap: 10px; /* controls space between icons */
+}
+
+.copy svg:hover{
+  cursor: pointer;
+  background-color: rgb(91, 91, 91);
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.copy svg{
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.inputBox button{
+ 
+ all: unset;margin-left: auto;
+ font-size: 30px;
+ color: aliceblue;
+ cursor: pointer;
+}
+
+input:focus{
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+
+.msg pre {
+  background: #0f172a;      /* dark slate */
+  padding: 16px;
+  border-radius: 12px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+
+.msg code {
+  color: #e5e7eb;           /* light text */
+  font-family: "Fira Code", monospace;
+}
+
+.msg pre code {
+  color: #e5e7eb;
+}
+
+.name{
+  color: #ffffff;
+  margin-left: 10%;
+  font-weight: 100;
+  width: max-content;
+  padding: 4px;
+  background-color: rgb(53, 53, 53);
+  position: fixed;
+  border-radius: 5px;
+}
+
+.name:hover{
+  cursor: pointer;
+  background-color: rgb(53, 53, 53);
+  width: max-content;
+  padding: 4px;
+  font-weight: 100;
+  border-radius: 5px;
+
+  
+}
